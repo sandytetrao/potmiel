@@ -1,0 +1,74 @@
+body {
+    margin: 0; 
+    padding: 0;
+    background-color: #ffeb3b; /* Fond jaune vif */
+    font-family: 'Arial', sans-serif; /* Police simple pour garantir la lisibilité */
+}
+
+header {
+     background-image: url('image/texture.jpg'); /* Chemin vers votre image */
+    background-size: cover; /* Recouvre complètement l'en-tête */
+    background-position: center; /* Centre l'image */
+    padding: 20px; /* Ajoute du padding autour du titre */
+    text-align: center; /* Centre le texte */
+    color: white; /* Changer la couleur du texte pour le contraste */
+}
+
+header h1 {
+
+color: black; /* Change la couleur du
+
+texte en noir */
+
+font-size: 3em; /* Augmente la taille du texte (ajustez selon vos besoins) */ margin: O; /* Supprime la marge par défaut autour de l'en-tête */
+}
+.abeilles-container {
+    position: relative;
+    width: 100%; /* Prend toute la largeur */
+    height: 100px; /* Ajustez la hauteur si nécessaire */
+    overflow: hidden; /* Cache tout débordement */
+}
+
+.abeille {
+    position: absolute; 
+    width: 100px; /* Ajustez la taille de l'abeille si besoin */
+    animation: move 5s linear infinite; /* Appel de l'animation */
+}
+/* Délai d'animation pour chaque abeille */ .abeille-1 {
+
+animation-delay: Os; /* Pas de délai */
+
+}
+
+
+.abeille-2 {
+
+animation-delay: 1s; /* Délai de 1 seconde*/
+}
+.abeille-3{
+
+animation-delay: 2s; /* Délai de 2secondes */
+
+}
+
+.abeille-4 {
+	animation-delay: 1.5s; /* Délai de 1.5 seconde*/
+}
+
+
+@keyframes move {
+    0% {
+        left: -60px; /* Commence hors de la vue à gauche */
+    }
+    100% {
+        left: 100%; /* Va à droite à la fin de l'écran */
+    }
+}
+
+main {
+	text-align:center; /*centre le texte dans le corps principal*/
+	padding:30px; /*Ajout de marge pour le contenu*/
+}
+
+
+ 
